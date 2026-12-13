@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:08111f,48:0f2a3d,78:00d1ff,100:5b2cff&text=Mahammad&reversal=false&fontColor=e6f7ff&fontSize=58&fontAlignY=39&desc=DevOps%20%26%20MLOps%20Engineer&descAlignY=58&descAlign=50&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:08111f,48:0f2a3d,78:00d1ff,100:5b2cff&text=Mahammad&reversal=false&fontColor=e6f7ff&fontSize=58&fontAlignY=39&desc=DevOps%20%26amp%3B%20MLOps%20Engineer&descAlignY=58&descAlign=50&animation=twinkling" />
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="https://i.giphy.com/l0Iy5RLk94fLqaSRy.webp" width="760" alt="cyberpunk aesthetic loop" />
+  <img src="./assets/banner.svg" width="900" alt="Cyberpunk synthwave city with a neon sun and moving grid" />
 </p>
 
 ---
@@ -70,8 +70,9 @@ environment : Linux-first mindset
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 Junior MLOps Engineer</h3>
-      <b>SOCAR Tech</b> · Baku, On-site<br/>
+      <a href="https://www.linkedin.com/company/socartech"><img src="./assets/socar-tech.png" width="56" align="left" alt="SOCAR Tech" /></a>
+      <h3>Junior MLOps Engineer</h3>
+      <a href="https://www.linkedin.com/company/socartech"><b>SOCAR Tech</b></a> · Baku, On-site<br/>
       <sub>Nov 2026 – Present</sub>
       <ul>
         <li>On-premises GPU clusters on Kubernetes</li>
@@ -83,8 +84,9 @@ environment : Linux-first mindset
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ DevOps Engineer Intern</h3>
-      <b>Unibank</b> · Baku, On-site<br/>
+      <a href="https://www.linkedin.com/showcase/lifeinu"><img src="./assets/unibank.png" width="56" align="left" alt="Unibank" /></a>
+      <h3>DevOps Engineer Intern</h3>
+      <a href="https://www.linkedin.com/showcase/lifeinu"><b>Unibank</b></a> · Baku, On-site<br/>
       <sub>Jul 2026 – Sep 2026</sub>
       <ul>
         <li>Administered Ubuntu VMs on-prem: systemd, logs, networking</li>
