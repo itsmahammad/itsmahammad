@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" width="900" height="390" role="img" aria-label="Profile: Mahammad Mammadov, Junior MLOps Engineer at SOCAR Tech, DevOps background at Unibank, based in Baku, Azerbaijan">
+  <defs>
+    <linearGradient id="logo" gradientUnits="userSpaceOnUse" x1="50" y1="80" x2="284" y2="314">
+      <stop offset="0" stop-color="#cba6f7"/>
+      <stop offset="0.5" stop-color="#f5c2e7"/>
+      <stop offset="1" stop-color="#89b4fa"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; font-size: 15px; white-space: pre; }
+      .art { font-size: 22px; font-weight: 700; }
+      .k { fill: #cba6f7; font-weight: 700; }
+      .v { fill: #cdd6f4; }
+      .s { fill: #6c7086; }
+      .u { fill: #a6e3a1; font-weight: 700; }
+      .h { fill: #89b4fa; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="388" rx="12" fill="#1e1e2e" stroke="#45475a" stroke-width="1.5"/>
+
+  <!-- pixel mark -->
+  <g fill="url(#logo)"><rect x="50" y="80" width="30" height="30" rx="5"/><rect x="254" y="80" width="30" height="30" rx="5"/><rect x="50" y="114" width="30" height="30" rx="5"/><rect x="84" y="114" width="30" height="30" rx="5"/><rect x="220" y="114" width="30" height="30" rx="5"/><rect x="254" y="114" width="30" height="30" rx="5"/><rect x="50" y="148" width="30" height="30" rx="5"/><rect x="118" y="148" width="30" height="30" rx="5"/><rect x="186" y="148" width="30" height="30" rx="5"/><rect x="254" y="148" width="30" height="30" rx="5"/><rect x="50" y="182" width="30" height="30" rx="5"/><rect x="152" y="182" width="30" height="30" rx="5"/><rect x="254" y="182" width="30" height="30" rx="5"/><rect x="50" y="216" width="30" height="30" rx="5"/><rect x="254" y="216" width="30" height="30" rx="5"/><rect x="50" y="250" width="30" height="30" rx="5"/><rect x="254" y="250" width="30" height="30" rx="5"/><rect x="50" y="284" width="30" height="30" rx="5"/><rect x="254" y="284" width="30" height="30" rx="5"/></g>
+
+  <!-- info -->
+  <g>
+    <text x="360" y="48"><tspan class="u">mahammad</tspan><tspan class="s">@</tspan><tspan class="h">profile</tspan></text>
+    <text x="360" y="68" class="s">────────────────────────────</text>
+    <text x="360" y="94"><tspan class="k">Name       </tspan><tspan class="v">Mahammad Mammadov</tspan></text>
+    <text x="360" y="118"><tspan class="k">Role       </tspan><tspan class="v">Junior MLOps Engineer @ SOCAR Tech</tspan></text>
+    <text x="360" y="142"><tspan class="k">Background </tspan><tspan class="v">DevOps @ Unibank</tspan></text>
+    <text x="360" y="166"><tspan class="k">Location   </tspan><tspan class="v">Baku, Azerbaijan</tspan></text>
+    <text x="360" y="190"><tspan class="k">OS         </tspan><tspan class="v">Linux (Ubuntu, RHEL)</tspan></text>
+    <text x="360" y="214"><tspan class="k">Containers </tspan><tspan class="v">Docker, Kubernetes</tspan></text>
+    <text x="360" y="238"><tspan class="k">CI/CD      </tspan><tspan class="v">GitLab CI, GitHub Actions, Argo CD</tspan></text>
+    <text x="360" y="262"><tspan class="k">IaC        </tspan><tspan class="v">Terraform, Ansible</tspan></text>
+    <text x="360" y="286"><tspan class="k">Monitoring </tspan><tspan class="v">Prometheus, Grafana</tspan></text>
+    <text x="360" y="310"><tspan class="k">Cloud      </tspan><tspan class="v">Azure</tspan></text>
+    <text x="360" y="334"><tspan class="k">Code       </tspan><tspan class="v">Python, Bash, REST APIs</tspan></text>
+  </g>
+
+  <!-- palette blocks -->
+  <g>
+    <rect x="360" y="352" width="28" height="16" rx="3" fill="#f38ba8"/>
+    <rect x="392" y="352" width="28" height="16" rx="3" fill="#fab387"/>
+    <rect x="424" y="352" width="28" height="16" rx="3" fill="#f9e2af"/>
+    <rect x="456" y="352" width="28" height="16" rx="3" fill="#a6e3a1"/>
+    <rect x="488" y="352" width="28" height="16" rx="3" fill="#94e2d5"/>
+    <rect x="520" y="352" width="28" height="16" rx="3" fill="#89b4fa"/>
+    <rect x="552" y="352" width="28" height="16" rx="3" fill="#cba6f7"/>
+    <rect x="584" y="352" width="28" height="16" rx="3" fill="#f5c2e7"/>
+  </g>
+</svg>

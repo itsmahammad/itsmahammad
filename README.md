@@ -1,27 +1,27 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:08111f,48:0f2a3d,78:00d1ff,100:5b2cff&text=Mahammad&reversal=false&fontColor=e6f7ff&fontSize=58&fontAlignY=39&desc=DevOps%20%26amp%3B%20MLOps%20Engineer&descAlignY=58&descAlign=50&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:11111b,35:1e1e2e,70:cba6f7,100:89b4fa&text=Mahammad&reversal=false&fontColor=cdd6f4&fontSize=58&fontAlignY=39&desc=DevOps%20%26amp%3B%20MLOps%20Engineer&descAlignY=58&descAlign=50&animation=twinkling" />
 </p>
 
 <p align="center">
   <a href="https://github.com/itsmahammad">
-    <img src="https://img.shields.io/badge/GitHub-08111f?style=for-the-badge&logo=github&logoColor=9be7ff&labelColor=08111f" />
+    <img src="https://img.shields.io/badge/GitHub-1e1e2e?style=for-the-badge&logo=github&logoColor=cba6f7&labelColor=1e1e2e" />
   </a>
   <a href="https://mahammad-mammadov.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-08111f?style=for-the-badge&logo=vercel&logoColor=9be7ff&labelColor=08111f" />
+    <img src="https://img.shields.io/badge/Portfolio-1e1e2e?style=for-the-badge&logo=vercel&logoColor=89b4fa&labelColor=1e1e2e" />
   </a>
   <a href="https://www.linkedin.com/in/itsmahammad/">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1624?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGZpbGw9IiM5YmU3ZmYiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&labelColor=0d1624" />
+    <img src="https://img.shields.io/badge/LinkedIn-1e1e2e?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTGlua2VkSW48L3RpdGxlPjxwYXRoIGZpbGw9IiM3NGM3ZWMiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&labelColor=1e1e2e" />
   </a>
   <a href="mailto:mahammadjm-azmpa201@code.edu.az">
-    <img src="https://img.shields.io/badge/Email-101828?style=for-the-badge&logo=gmail&logoColor=9be7ff&labelColor=101828" />
+    <img src="https://img.shields.io/badge/Email-1e1e2e?style=for-the-badge&logo=gmail&logoColor=f5c2e7&labelColor=1e1e2e" />
   </a>
   <a href="https://leetcode.com/u/itsmahammad/">
-    <img src="https://img.shields.io/badge/LeetCode-101828?style=for-the-badge&logo=leetcode&logoColor=9be7ff&labelColor=101828" />
+    <img src="https://img.shields.io/badge/LeetCode-1e1e2e?style=for-the-badge&logo=leetcode&logoColor=fab387&labelColor=1e1e2e" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1200&color=9BE7FF&center=true&vCenter=true&width=900&lines=Junior+MLOps+Engineer+%40+SOCAR+Tech.;Running+on-prem+Kubernetes+%E2%80%94+GPU+clusters+included.;GitOps+with+GitLab+CI+%2B+Argo+CD.+Secrets+in+Vault.;Curious+about+how+things+work+under+the+hood." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1200&color=CBA6F7&center=true&vCenter=true&width=900&lines=Junior+MLOps+Engineer+%40+SOCAR+Tech.;Linux%2C+Kubernetes%2C+and+CI%2FCD+every+day.;Curious+about+how+things+work+under+the+hood.;Interested+in+how+AI+and+tech+shape+the+world." alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/banner.svg" width="900" alt="Cyberpunk synthwave city with a neon sun and moving grid" />
+  <img src="./assets/banner.svg" width="900" alt="Synthwave city with a neon sun and moving grid in Catppuccin Mocha colors" />
 </p>
 
 ---
@@ -48,20 +48,9 @@ Erasmus+ in Türkiye and Huawei Seeds for the Future in China pushed me outside 
 
 <h2 align="center">Profile Signal</h2>
 
-```text
-[ identity ]
-name        : Mahammad Mammadov
-role        : Junior MLOps Engineer @ SOCAR Tech
-background  : DevOps (on-prem Kubernetes, Linux, GitOps)
-location    : Baku, Azerbaijan
-platform    : Kubernetes (kubeadm), Docker, Helm, Istio, Calico, MetalLB
-delivery    : GitLab CI, GitHub Actions, Argo CD
-infra       : Terraform, Ansible, Bash, Python
-observe     : Prometheus, Grafana, Alertmanager, EFK
-secrets     : HashiCorp Vault
-cloud       : Azure (AKS, ACR, Azure SQL)
-environment : Linux-first mindset
-```
+<p align="center">
+  <img src="./assets/profile.svg" width="900" alt="Profile card: Mahammad Mammadov, Junior MLOps Engineer at SOCAR Tech, DevOps background at Unibank, Baku. Linux, Docker, Kubernetes, GitLab CI, GitHub Actions, Argo CD, Terraform, Ansible, Prometheus, Grafana, Azure, Python, Bash, REST APIs" />
+</p>
 
 ---
 
@@ -102,31 +91,47 @@ environment : Linux-first mindset
 
 ---
 
+<h2 align="center">Achievements</h2>
+
+<table align="center">
+  <tr>
+    <td width="900" valign="top">
+      <a href="https://www.huawei.com/minisite/seeds-for-the-future/"><img src="./assets/huawei.svg" width="56" align="left" alt="Huawei" /></a>
+      <h3>Huawei Seeds for the Future 2025</h3>
+      <a href="https://www.huawei.com/minisite/seeds-for-the-future/"><b>Huawei</b></a> · Shenzhen, China<br/>
+      <sub>Aug 2025</sub>
+      <p>Selected as one of 10 students to represent Azerbaijan in Huawei's international technology program focused on cloud computing, AI, and digital infrastructure.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
 <h2 align="center">Current Focus</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Role-MLOps%20%40%20SOCAR%20Tech-0b1423?style=flat-square&labelColor=08111f&color=00d1ff" />
-  <img src="https://img.shields.io/badge/Platform-On--prem%20Kubernetes-0b1423?style=flat-square&labelColor=08111f&color=6c63ff" />
-  <img src="https://img.shields.io/badge/Compute-GPU%20Clusters-0b1423?style=flat-square&labelColor=08111f&color=00d1ff" />
-  <img src="https://img.shields.io/badge/Delivery-GitOps%20%28Argo%20CD%29-0b1423?style=flat-square&labelColor=08111f&color=6c63ff" />
-  <img src="https://img.shields.io/badge/Environment-Linux-0b1423?style=flat-square&labelColor=08111f&color=00d1ff" />
+  <img src="https://img.shields.io/badge/Role-MLOps%20%40%20SOCAR%20Tech-cba6f7?style=flat-square&labelColor=11111b" />
+  <img src="https://img.shields.io/badge/Platform-On--prem%20Kubernetes-89b4fa?style=flat-square&labelColor=11111b" />
+  <img src="https://img.shields.io/badge/Compute-GPU%20Clusters-f5c2e7?style=flat-square&labelColor=11111b" />
+  <img src="https://img.shields.io/badge/Delivery-CI%2FCD-a6e3a1?style=flat-square&labelColor=11111b" />
+  <img src="https://img.shields.io/badge/Environment-Linux-fab387?style=flat-square&labelColor=11111b" />
 </p>
 
 <table align="center">
   <tr>
     <td width="50%" valign="top">
       <pre lang="text"><code>now/
-- operating GPU workloads on Kubernetes
-- GitLab CI + Argo CD delivery
-- Prometheus / Grafana observability
-- Vault-backed secret management</code></pre>
+- running GPU workloads on Kubernetes
+- CI/CD with GitLab CI and Argo CD
+- monitoring with Prometheus and Grafana
+- getting better at Linux and Python</code></pre>
     </td>
     <td width="50%" valign="top">
       <pre lang="text"><code>next/
-- model serving &amp; inference at scale
-- MLflow registry + continuous training
-- drift &amp; performance monitoring
-- smarter GPU node scheduling</code></pre>
+- serving ML models in production
+- model tracking with MLflow
+- monitoring model quality over time
+- scheduling GPU workloads well</code></pre>
     </td>
   </tr>
 </table>
@@ -136,54 +141,48 @@ environment : Linux-first mindset
 <h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kubernetes,docker,linux,ubuntu,redhat,gitlab,githubactions,terraform,ansible,prometheus,grafana,elasticsearch&perline=12" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=azure,python,bash,nginx,postgres,redis,git,github,dotnet,cs&perline=10" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,python,git,docker,kubernetes,gitlab,githubactions,terraform,ansible,prometheus,grafana,azure,postgres&perline=14" />
 </p>
 
-<h3 align="center">Kubernetes & Containers</h3>
+<h3 align="center">Foundations</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Kubernetes-08111f?style=for-the-badge&logo=kubernetes&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Docker-08111f?style=for-the-badge&logo=docker&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Helm-08111f?style=for-the-badge&logo=helm&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Istio-08111f?style=for-the-badge&logo=istio&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Calico-08111f?style=for-the-badge&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/MetalLB-08111f?style=for-the-badge&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Nexus-08111f?style=for-the-badge&logo=sonatype&logoColor=9be7ff&labelColor=08111f" />
+  <img src="https://img.shields.io/badge/Linux-1e1e2e?style=for-the-badge&logo=linux&logoColor=f9e2af&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/Bash-1e1e2e?style=for-the-badge&logo=gnubash&logoColor=a6e3a1&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/Python-1e1e2e?style=for-the-badge&logo=python&logoColor=89b4fa&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/Git-1e1e2e?style=for-the-badge&logo=git&logoColor=fab387&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/REST%20APIs-1e1e2e?style=for-the-badge&logo=swagger&logoColor=a6e3a1&labelColor=1e1e2e" />
 </p>
 
-<h3 align="center">CI/CD & GitOps</h3>
+<h3 align="center">Containers</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/GitLab%20CI-08111f?style=for-the-badge&logo=gitlab&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-08111f?style=for-the-badge&logo=githubactions&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Argo%20CD-08111f?style=for-the-badge&logo=argo&logoColor=9be7ff&labelColor=08111f" />
+  <img src="https://img.shields.io/badge/Docker-1e1e2e?style=for-the-badge&logo=docker&logoColor=89b4fa&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/Kubernetes-1e1e2e?style=for-the-badge&logo=kubernetes&logoColor=74c7ec&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/Helm-1e1e2e?style=for-the-badge&logo=helm&logoColor=b4befe&labelColor=1e1e2e" />
 </p>
 
-<h3 align="center">IaC & Automation</h3>
+<h3 align="center">CI/CD</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Terraform-08111f?style=for-the-badge&logo=terraform&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Ansible-08111f?style=for-the-badge&logo=ansible&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Python-08111f?style=for-the-badge&logo=python&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Bash-08111f?style=for-the-badge&logo=gnubash&logoColor=9be7ff&labelColor=08111f" />
+  <img src="https://img.shields.io/badge/GitLab%20CI-1e1e2e?style=for-the-badge&logo=gitlab&logoColor=fab387&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-1e1e2e?style=for-the-badge&logo=githubactions&logoColor=89b4fa&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/Argo%20CD-1e1e2e?style=for-the-badge&logo=argo&logoColor=f38ba8&labelColor=1e1e2e" />
 </p>
 
-<h3 align="center">Observability & Security</h3>
+<h3 align="center">Infrastructure as Code</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Prometheus-08111f?style=for-the-badge&logo=prometheus&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Grafana-08111f?style=for-the-badge&logo=grafana&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Elasticsearch-08111f?style=for-the-badge&logo=elasticsearch&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Vault-08111f?style=for-the-badge&logo=vault&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Trivy-08111f?style=for-the-badge&logo=trivy&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/SonarQube-08111f?style=for-the-badge&logo=sonarqubeserver&logoColor=9be7ff&labelColor=08111f" />
+  <img src="https://img.shields.io/badge/Terraform-1e1e2e?style=for-the-badge&logo=terraform&logoColor=cba6f7&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/Ansible-1e1e2e?style=for-the-badge&logo=ansible&logoColor=f38ba8&labelColor=1e1e2e" />
 </p>
 
-<h3 align="center">Cloud, MLOps & Data</h3>
+<h3 align="center">Monitoring</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Azure%20(AKS%20%C2%B7%20ACR)-08111f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTWljcm9zb2Z0IEF6dXJlPC90aXRsZT48cGF0aCBmaWxsPSIjOWJlN2ZmIiBkPSJNMjIuMzc5IDIzLjM0M2ExLjYyIDEuNjIgMCAwIDAgMS41MzYtMi4xNHYuMDAyTDE3LjM1IDEuNzZBMS42MiAxLjYyIDAgMCAwIDE1LjgxNi42NTdIOC4xODRBMS42MiAxLjYyIDAgMCAwIDYuNjUgMS43NkwuMDg2IDIxLjIwNGExLjYyIDEuNjIgMCAwIDAgMS41MzYgMi4xMzloNC43NDFhMS42MiAxLjYyIDAgMCAwIDEuNTM1LTEuMTAzbC45NzctMi44OTIgNC45NDcgMy42NzVjLjI4LjIwOC42MTguMzIuOTY2LjMybS0zLjA4NC0xMi41MzEgMy42MjQgMTAuNzM5YS41NC41NCAwIDAgMS0uNTEuNzEzdi0uMDAxaC0uMDNhLjU0LjU0IDAgMCAxLS4zMjItLjEwNmwtOS4yODctNi45aDQuODUzbTYuMzEzIDcuMDA2Yy4xMTYtLjMyNi4xMy0uNjk0LjAwNy0xLjA1OEw5Ljc5IDEuNzZhMS43MjIgMS43MjIgMCAwIDAtLjAwNy0uMDJoNi4wMzRhLjU0LjU0IDAgMCAxIC41MTIuMzY2bDYuNTYyIDE5LjQ0NWEuNTQuNTQgMCAwIDEtLjMzOC42ODQiLz48L3N2Zz4%3D&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/MLflow-08111f?style=for-the-badge&logo=mlflow&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/NVIDIA%20GPUs-08111f?style=for-the-badge&logo=nvidia&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/PostgreSQL-08111f?style=for-the-badge&logo=postgresql&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Redis-08111f?style=for-the-badge&logo=redis&logoColor=9be7ff&labelColor=08111f" />
+  <img src="https://img.shields.io/badge/Prometheus-1e1e2e?style=for-the-badge&logo=prometheus&logoColor=fab387&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/Grafana-1e1e2e?style=for-the-badge&logo=grafana&logoColor=f9e2af&labelColor=1e1e2e" />
+</p>
+
+<h3 align="center">Cloud & Data</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Azure-1e1e2e?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTWljcm9zb2Z0IEF6dXJlPC90aXRsZT48cGF0aCBmaWxsPSIjODliNGZhIiBkPSJNMjIuMzc5IDIzLjM0M2ExLjYyIDEuNjIgMCAwIDAgMS41MzYtMi4xNHYuMDAyTDE3LjM1IDEuNzZBMS42MiAxLjYyIDAgMCAwIDE1LjgxNi42NTdIOC4xODRBMS42MiAxLjYyIDAgMCAwIDYuNjUgMS43NkwuMDg2IDIxLjIwNGExLjYyIDEuNjIgMCAwIDAgMS41MzYgMi4xMzloNC43NDFhMS42MiAxLjYyIDAgMCAwIDEuNTM1LTEuMTAzbC45NzctMi44OTIgNC45NDcgMy42NzVjLjI4LjIwOC42MTguMzIuOTY2LjMybS0zLjA4NC0xMi41MzEgMy42MjQgMTAuNzM5YS41NC41NCAwIDAgMS0uNTEuNzEzdi0uMDAxaC0uMDNhLjU0LjU0IDAgMCAxLS4zMjItLjEwNmwtOS4yODctNi45aDQuODUzbTYuMzEzIDcuMDA2Yy4xMTYtLjMyNi4xMy0uNjk0LjAwNy0xLjA1OEw5Ljc5IDEuNzZhMS43MjIgMS43MjIgMCAwIDAtLjAwNy0uMDJoNi4wMzRhLjU0LjU0IDAgMCAxIC41MTIuMzY2bDYuNTYyIDE5LjQ0NWEuNTQuNTQgMCAwIDEtLjMzOC42ODQiLz48L3N2Zz4%3D&labelColor=1e1e2e" />
+  <img src="https://img.shields.io/badge/PostgreSQL-1e1e2e?style=for-the-badge&logo=postgresql&logoColor=89b4fa&labelColor=1e1e2e" />
 </p>
 
 ---
@@ -191,55 +190,35 @@ environment : Linux-first mindset
 <h2 align="center">GitHub Analytics</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=itsmahammad&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmahammad&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=itsmahammad&show_icons=true&hide_border=true&theme=catppuccin_mocha&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmahammad&layout=compact&hide_border=true&theme=catppuccin_mocha&langs_count=8" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=itsmahammad&hide_border=true&background=0D1117&ring=9BE7FF&fire=6C63FF&currStreakLabel=9BE7FF&sideNums=D7E7FF&currStreakNum=D7E7FF&dates=8AA4BF&sideLabels=8AA4BF" />
+  <img height="170" src="https://streak-stats.demolab.com?user=itsmahammad&hide_border=true&background=1E1E2E&stroke=45475A&ring=CBA6F7&fire=F38BA8&currStreakLabel=CBA6F7&sideNums=CDD6F4&currStreakNum=CDD6F4&dates=A6ADC8&sideLabels=A6ADC8" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/itsmahammad?style=for-the-badge&logo=github&logoColor=9be7ff&label=Followers&labelColor=08111f&color=0f172a" />
-  <img src="https://img.shields.io/github/stars/itsmahammad?style=for-the-badge&logo=github&logoColor=9be7ff&label=User%20Stars&labelColor=08111f&color=0f172a" />
-  <img src="https://img.shields.io/badge/Focus-DevOps%20%26%20MLOps-0f172a?style=for-the-badge&logo=kubernetes&logoColor=9be7ff&labelColor=08111f" />
-  <img src="https://img.shields.io/badge/Discipline-GitOps-0f172a?style=for-the-badge&logo=argo&logoColor=9be7ff&labelColor=08111f" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/00d1ff/itsmahammad" alt="Mahammad's contribution graph" width="95%" />
+  <img src="https://img.shields.io/github/followers/itsmahammad?style=for-the-badge&logo=github&logoColor=cba6f7&label=Followers&labelColor=1e1e2e&color=313244" />
+  <img src="https://img.shields.io/github/stars/itsmahammad?style=for-the-badge&logo=github&logoColor=f9e2af&label=Stars&labelColor=1e1e2e&color=313244" />
+  <img src="https://img.shields.io/badge/Focus-DevOps%20%26%20MLOps-313244?style=for-the-badge&logo=kubernetes&logoColor=89b4fa&labelColor=1e1e2e" />
 </p>
 
 ---
 
 <h2 align="center">Terminal</h2>
 
-```bash
-mahammad@profile:~$ whoami
-Mahammad Mammadov
-
-mahammad@profile:~$ echo $ROLE
-Junior MLOps Engineer @ SOCAR Tech
-
-mahammad@profile:~$ stack --primary
-Kubernetes Docker Helm GitLab-CI Argo-CD Prometheus Grafana Vault
-
-mahammad@profile:~$ stack --secondary
-Terraform Ansible Python Bash Azure Istio Calico MetalLB
-
-mahammad@profile:~$ mindset
-curiosity under-the-hood reliability automation gitops
-
-mahammad@profile:~$ status
-keeping clusters healthy and models shipping
-```
+<p align="center">
+  <img src="./assets/terminal.svg" width="900" alt="Terminal: whoami Mahammad Mammadov; role Junior MLOps Engineer at SOCAR Tech; fundamentals linux, bash, python, git, docker, kubernetes, ci-cd, terraform, ansible, prometheus, grafana, azure, rest-apis; interests how things work under the hood, AI and technology and how they shape the world" />
+</p>
 
 ---
 
 <h2 align="center">Contact</h2>
 
 <p align="center">
-Always happy to talk about Kubernetes, GitOps, on-prem infrastructure, and MLOps, or just how things work under the hood.
+Open to discussing innovative ideas, AI, technology, and how they shape the world.<br/>
+Open to both international and local opportunities. Feel free to reach out.
 </p>
 
 <p align="center">
@@ -248,5 +227,5 @@ Always happy to talk about Kubernetes, GitOps, on-prem infrastructure, and MLOps
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:08111f,48:0f2a3d,78:00d1ff,100:5b2cff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:11111b,35:1e1e2e,70:cba6f7,100:89b4fa" />
 </p>

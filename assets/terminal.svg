@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Terminal: whoami Mahammad Mammadov, role Junior MLOps Engineer at SOCAR Tech, fundamentals linux bash python git docker kubernetes ci/cd terraform ansible prometheus grafana azure">
+  <defs>
+    <style>
+      text { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'DejaVu Sans Mono', monospace; font-size: 15px; white-space: pre; }
+      .t  { fill: #cdd6f4; }
+      .s  { fill: #a6adc8; }
+      .u  { fill: #a6e3a1; font-weight: 700; }
+      .h  { fill: #89b4fa; font-weight: 700; }
+      .p  { fill: #cba6f7; font-weight: 700; }
+      .c  { fill: #f9e2af; }
+      .ln { animation: in .35s ease-out both; }
+      @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: translateX(0); } }
+      .cur { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 0%,100% { opacity: 1 } 50% { opacity: 0 } }
+    </style>
+  </defs>
+
+  <!-- window -->
+  <rect x="1" y="1" width="898" height="418" rx="12" fill="#1e1e2e" stroke="#45475a" stroke-width="1.5"/>
+  <path d="M1 13 a12 12 0 0 1 12 -12 h874 a12 12 0 0 1 12 12 v25 h-898 z" fill="#181825"/>
+  <line x1="1" y1="38" x2="899" y2="38" stroke="#313244"/>
+  <circle cx="24" cy="20" r="6.5" fill="#f38ba8"/>
+  <circle cx="46" cy="20" r="6.5" fill="#f9e2af"/>
+  <circle cx="68" cy="20" r="6.5" fill="#a6e3a1"/>
+  <text x="450" y="25" text-anchor="middle" class="s" style="font-size:13px">mahammad@profile: ~</text>
+
+  <!-- 1 -->
+  <g class="ln" style="animation-delay:.2s">
+    <text x="24" y="70"><tspan class="u">mahammad</tspan><tspan class="s">@</tspan><tspan class="h">profile</tspan><tspan class="s">:</tspan><tspan class="p">~$</tspan><tspan class="t"> whoami</tspan></text>
+  </g>
+  <g class="ln" style="animation-delay:.5s"><text x="24" y="94" class="t">Mahammad Mammadov</text></g>
+
+  <!-- 2 -->
+  <g class="ln" style="animation-delay:.9s">
+    <text x="24" y="130"><tspan class="u">mahammad</tspan><tspan class="s">@</tspan><tspan class="h">profile</tspan><tspan class="s">:</tspan><tspan class="p">~$</tspan><tspan class="t"> echo $ROLE</tspan></text>
+  </g>
+  <g class="ln" style="animation-delay:1.2s"><text x="24" y="154" class="t">Junior MLOps Engineer @ SOCAR Tech</text></g>
+
+  <!-- 3 -->
+  <g class="ln" style="animation-delay:1.6s">
+    <text x="24" y="190"><tspan class="u">mahammad</tspan><tspan class="s">@</tspan><tspan class="h">profile</tspan><tspan class="s">:</tspan><tspan class="p">~$</tspan><tspan class="t"> ls ~/fundamentals</tspan></text>
+  </g>
+  <g class="ln" style="animation-delay:1.9s">
+    <text x="24" y="214"><tspan fill="#f38ba8">linux</tspan><tspan>   </tspan><tspan fill="#fab387">bash</tspan><tspan>   </tspan><tspan fill="#f9e2af">python</tspan><tspan>   </tspan><tspan fill="#a6e3a1">git</tspan><tspan>   </tspan><tspan fill="#94e2d5">docker</tspan><tspan>   </tspan><tspan fill="#89dceb">kubernetes</tspan><tspan>   </tspan><tspan fill="#74c7ec">ci-cd</tspan></text>
+  </g>
+  <g class="ln" style="animation-delay:2.1s">
+    <text x="24" y="238"><tspan fill="#89b4fa">terraform</tspan><tspan>   </tspan><tspan fill="#b4befe">ansible</tspan><tspan>   </tspan><tspan fill="#cba6f7">prometheus</tspan><tspan>   </tspan><tspan fill="#f5c2e7">grafana</tspan><tspan>   </tspan><tspan fill="#eba0ac">azure</tspan><tspan>   </tspan><tspan fill="#f2cdcd">rest-apis</tspan></text>
+  </g>
+
+  <!-- 4 -->
+  <g class="ln" style="animation-delay:2.5s">
+    <text x="24" y="274"><tspan class="u">mahammad</tspan><tspan class="s">@</tspan><tspan class="h">profile</tspan><tspan class="s">:</tspan><tspan class="p">~$</tspan><tspan class="t"> cat interests.txt</tspan></text>
+  </g>
+  <g class="ln" style="animation-delay:2.8s"><text x="24" y="298" class="t">how things work under the hood</text></g>
+  <g class="ln" style="animation-delay:3.0s"><text x="24" y="322" class="t">ai, technology, and how they shape the world</text></g>
+
+  <!-- 5 -->
+  <g class="ln" style="animation-delay:3.4s">
+    <text x="24" y="358"><tspan class="u">mahammad</tspan><tspan class="s">@</tspan><tspan class="h">profile</tspan><tspan class="s">:</tspan><tspan class="p">~$</tspan><tspan class="t"> status</tspan></text>
+  </g>
+  <g class="ln" style="animation-delay:3.7s"><text x="24" y="382" class="c">learning something new every day</text></g>
+  <g class="ln" style="animation-delay:4s">
+    <text x="24" y="406"><tspan class="u">mahammad</tspan><tspan class="s">@</tspan><tspan class="h">profile</tspan><tspan class="s">:</tspan><tspan class="p">~$</tspan><tspan class="t"> </tspan><tspan class="cur" fill="#f5e0dc">█</tspan></text>
+  </g>
+</svg>

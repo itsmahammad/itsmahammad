@@ -1,18 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Cyberpunk synthwave city with a neon sun and moving grid">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#05070f"/>
-      <stop offset="0.55" stop-color="#140a33"/>
-      <stop offset="1" stop-color="#3a0d4f"/>
+      <stop offset="0" stop-color="#11111b"/>
+      <stop offset="0.55" stop-color="#1e1e2e"/>
+      <stop offset="1" stop-color="#45475a"/>
     </linearGradient>
     <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffd36b"/>
-      <stop offset="0.45" stop-color="#ff3fa4"/>
-      <stop offset="1" stop-color="#7a2cff"/>
+      <stop offset="0" stop-color="#f9e2af"/>
+      <stop offset="0.35" stop-color="#fab387"/>
+      <stop offset="0.65" stop-color="#f5c2e7"/>
+      <stop offset="1" stop-color="#cba6f7"/>
     </linearGradient>
     <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#12042a"/>
-      <stop offset="1" stop-color="#05070f"/>
+      <stop offset="0" stop-color="#181825"/>
+      <stop offset="1" stop-color="#11111b"/>
     </linearGradient>
     <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#fff" stop-opacity="0"/>
@@ -66,7 +67,7 @@
   <rect width="900" height="320" fill="url(#sky)"/>
 
   <!-- stars -->
-  <g fill="#e6f7ff">
+  <g fill="#cdd6f4">
     <circle class="tw" cx="60" cy="30" r="1.2"/>
     <circle class="tw" cx="140" cy="70" r="1" style="animation-delay:.6s"/>
     <circle class="tw" cx="230" cy="22" r="1.4" style="animation-delay:1.2s"/>
@@ -87,7 +88,7 @@
   </g>
 
   <!-- back skyline -->
-  <g fill="#1b0b3d">
+  <g fill="#313244">
     <rect x="20" y="150" width="40" height="60"/>
     <rect x="70" y="120" width="30" height="90"/>
     <rect x="110" y="160" width="50" height="50"/>
@@ -100,7 +101,7 @@
   </g>
 
   <!-- front skyline -->
-  <g fill="#0a0618">
+  <g fill="#181825">
     <rect x="0" y="170" width="34" height="40"/>
     <rect x="40" y="140" width="26" height="70"/>
     <rect x="90" y="100" width="34" height="110"/>
@@ -120,11 +121,11 @@
   </g>
 
   <!-- antenna lights -->
-  <circle cx="107" cy="78" r="2.2" fill="#ff3fa4" class="cursor" filter="url(#softglow)"/>
-  <circle cx="679" cy="73" r="2.2" fill="#00d1ff" class="cursor" style="animation-delay:.5s" filter="url(#softglow)"/>
+  <circle cx="107" cy="78" r="2.2" fill="#f5c2e7" class="cursor" filter="url(#softglow)"/>
+  <circle cx="679" cy="73" r="2.2" fill="#89b4fa" class="cursor" style="animation-delay:.5s" filter="url(#softglow)"/>
 
   <!-- windows -->
-  <g fill="#00d1ff" filter="url(#softglow)">
+  <g fill="#89b4fa" filter="url(#softglow)">
     <rect class="win" x="96" y="112" width="4" height="3"/>
     <rect class="win" x="110" y="130" width="4" height="3" style="animation-delay:1s"/>
     <rect class="win" x="96" y="160" width="4" height="3" style="animation-delay:2s"/>
@@ -136,7 +137,7 @@
     <rect class="win" x="762" y="135" width="4" height="3" style="animation-delay:1.2s"/>
     <rect class="win" x="852" y="150" width="4" height="3" style="animation-delay:2.2s"/>
   </g>
-  <g fill="#ff3fa4" filter="url(#softglow)">
+  <g fill="#f5c2e7" filter="url(#softglow)">
     <rect class="win" x="48" y="155" width="4" height="3" style="animation-delay:1.7s"/>
     <rect class="win" x="145" y="165" width="4" height="3" style="animation-delay:.3s"/>
     <rect class="win" x="630" y="165" width="4" height="3" style="animation-delay:2.7s"/>
@@ -146,7 +147,7 @@
 
   <!-- floor -->
   <rect x="0" y="205" width="900" height="115" fill="url(#floor)"/>
-  <g mask="url(#floorFade)" clip-path="url(#floorClip)" stroke="#00d1ff" stroke-width="1.2" filter="url(#softglow)">
+  <g mask="url(#floorFade)" clip-path="url(#floorClip)" stroke="#89b4fa" stroke-width="1.2" filter="url(#softglow)">
     <!-- converging lines -->
     <g opacity="0.85">
       <line x1="450" y1="205" x2="-450" y2="320"/>
@@ -162,7 +163,7 @@
       <line x1="450" y1="205" x2="1350" y2="320"/>
     </g>
     <!-- moving horizontals -->
-    <g class="grid" stroke="#ff3fa4" opacity="0.8">
+    <g class="grid" stroke="#cba6f7" opacity="0.8">
       <line x1="0" y1="193" x2="900" y2="193"/>
       <line x1="0" y1="209" x2="900" y2="209"/>
       <line x1="0" y1="225" x2="900" y2="225"/>
@@ -175,14 +176,10 @@
     </g>
   </g>
   <!-- horizon line -->
-  <line x1="0" y1="205" x2="900" y2="205" stroke="#ff3fa4" stroke-width="1.5" filter="url(#glow)"/>
+  <line x1="0" y1="205" x2="900" y2="205" stroke="#cba6f7" stroke-width="1.5" filter="url(#glow)"/>
 
-  <!-- terminal text -->
-  <g class="glitch">
-    <text x="450" y="292" text-anchor="middle" font-size="18" fill="#9be7ff" filter="url(#softglow)">$ kubectl apply -f future.yaml<tspan class="cursor" fill="#ff3fa4">_</tspan></text>
-  </g>
 
   <!-- scanlines -->
   <rect width="900" height="320" fill="url(#scan)"/>
-  <rect class="scanmove" x="0" y="0" width="900" height="30" fill="#9be7ff" opacity="0.04"/>
+  <rect class="scanmove" x="0" y="0" width="900" height="30" fill="#cdd6f4" opacity="0.03"/>
 </svg>
