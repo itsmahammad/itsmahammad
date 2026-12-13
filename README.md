@@ -190,7 +190,7 @@ Erasmus+ in Türkiye and Huawei Seeds for the Future in China pushed me outside 
 <h2 align="center">GitHub Analytics</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=itsmahammad&show_icons=true&hide_border=true&theme=catppuccin_mocha&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=itsmahammad&show_icons=true&hide_border=true&theme=catppuccin_mocha" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmahammad&layout=compact&hide_border=true&theme=catppuccin_mocha&langs_count=8" />
 </p>
 
