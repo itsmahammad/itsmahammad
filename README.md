@@ -204,6 +204,10 @@ Erasmus+ in Türkiye and Huawei Seeds for the Future in China pushed me outside 
   <img src="https://img.shields.io/badge/Focus-DevOps%20%26%20MLOps-313244?style=for-the-badge&logo=kubernetes&logoColor=89b4fa&labelColor=1e1e2e" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/itsmahammad/itsmahammad/output/snake-mocha.svg" width="95%" alt="Snake eating my contribution graph" />
+</p>
+
 ---
 
 <h2 align="center">Terminal</h2>
